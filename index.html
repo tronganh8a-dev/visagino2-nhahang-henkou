@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>特定技能２号（外食業）— Toàn bộ giấy tờ | JAPAN LINK</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --red:    #C8102E;
+  --navy:   #0D1F3C;
+  --gold:   #C9922A;
+  --cream:  #FDFAF5;
+  --light:  #F4F7FB;
+  --border: #D9E2EF;
+  --text:   #1A1A2E;
+  --sub:    #5A6A82;
+  --green:  #1A6B3A;
+  --orange: #B84A00;
+  --teal:   #0A5C6E;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Be Vietnam Pro','Noto Sans JP',sans-serif;background:var(--cream);color:var(--text);font-size:14px;line-height:1.6;}
+
+@media print{
+  body{background:white;font-size:11px;}
+  .no-print{display:none!important;}
+  .page-wrap{max-width:100%;padding:0;}
+  .card{box-shadow:none;}
+  header,.grp-hd,.badge,.footer-bar,.alert-box,.tab-hd{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  .item-row{break-inside:avoid;}
+}
+
+.page-wrap{max-width:960px;margin:0 auto;padding:26px 16px 80px;}
+
+/* HEADER */
+header{
+  background:var(--navy);border-radius:14px 14px 0 0;
+  padding:24px 30px 20px;display:flex;align-items:center;gap:22px;
+  position:relative;overflow:hidden;
+}
+header::before{content:'';position:absolute;top:-50px;right:-50px;width:230px;height:230px;border-radius:50%;background:rgba(200,16,46,0.09);}
+header::after{content:'';position:absolute;bottom:-30px;left:230px;width:140px;height:140px;border-radius:50%;background:rgba(201,146,42,0.07);}
+.logo-box{flex-shrink:0;background:white;border-radius:9px;padding:7px 12px;box-shadow:0 2px 14px rgba(0,0,0,0.18);}
+.logo-box img{height:50px;width:auto;display:block;}
+.hd{position:relative;z-index:1;}
+.hd .sup{font-size:10.5px;font-weight:700;letter-spacing:0.12em;color:var(--gold);text-transform:uppercase;margin-bottom:3px;}
+.hd h1{font-family:'Noto Sans JP',sans-serif;font-size:20px;font-weight:900;color:white;line-height:1.3;margin-bottom:3px;}
+.hd h2{font-size:12.5px;font-weight:500;color:rgba(255,255,255,0.6);margin-bottom:9px;}
+.pills{display:flex;flex-wrap:wrap;gap:5px;}
+.pill{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.17);border-radius:20px;padding:2px 10px;font-size:10.5px;color:rgba(255,255,255,0.8);font-weight:500;}
+.pill.red{background:rgba(200,16,46,0.28);border-color:rgba(200,16,46,0.42);color:#ffb3bc;}
+.pill.gold{background:rgba(201,146,42,0.25);border-color:rgba(201,146,42,0.4);color:#ffe4a0;}
+
+/* TAB NAV */
+.tab-nav{background:white;border:1px solid var(--border);border-top:none;display:flex;overflow-x:auto;}
+.tab-btn{
+  flex:1;min-width:0;padding:11px 10px;font-size:12px;font-weight:700;
+  cursor:pointer;border:none;background:transparent;
+  color:var(--sub);border-bottom:3px solid transparent;
+  transition:all 0.15s;white-space:nowrap;font-family:'Be Vietnam Pro',sans-serif;
+}
+.tab-btn:hover{background:var(--light);color:var(--navy);}
+.tab-btn.active{color:var(--navy);border-bottom-color:var(--red);}
+.tab-btn .tb-jp{font-family:'Noto Sans JP',sans-serif;font-size:10px;display:block;color:var(--sub);font-weight:400;margin-top:1px;}
+.tab-btn .tb-ct{font-size:10px;font-weight:500;color:var(--sub);margin-left:4px;}
+
+/* LEGEND */
+.legend{
+  background:white;border:1px solid var(--border);border-top:none;
+  padding:9px 28px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;
+}
+.leg-lbl{font-size:11px;font-weight:800;color:var(--sub);letter-spacing:0.04em;}
+.leg-item{display:flex;align-items:center;gap:5px;font-size:12px;color:#444;}
+.badge{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:22px;height:22px;border-radius:5px;
+  font-family:'Noto Sans JP',sans-serif;font-weight:800;font-size:13px;flex-shrink:0;
+}
+.badge.req{background:#E6F4EC;color:var(--green);}
+.badge.cond{background:#FFF3E0;color:var(--orange);}
+.prog-wrap{margin-left:auto;display:flex;align-items:center;gap:8px;}
+.prog-lbl{font-size:11px;color:var(--sub);white-space:nowrap;font-weight:600;}
+.prog-track{width:130px;height:5px;background:var(--border);border-radius:10px;overflow:hidden;}
+.prog-fill{height:100%;background:var(--gold);border-radius:10px;width:0%;transition:width 0.4s;}
+
+/* CARD */
+.card{background:white;border:1px solid var(--border);border-top:none;border-radius:0 0 14px 14px;overflow:hidden;box-shadow:0 4px 22px rgba(13,31,60,0.09);}
+
+/* TAB PANELS */
+.tab-panel{display:none;}
+.tab-panel.active{display:block;}
+
+/* NOTE BOX above table 2 */
+.note-banner{
+  background:#FFF8E1;border-bottom:1px solid var(--border);
+  padding:9px 22px;font-size:12.5px;color:#4a3000;
+  display:flex;align-items:flex-start;gap:8px;
+}
+.note-banner::before{content:'ℹ';font-size:15px;flex-shrink:0;margin-top:1px;}
+
+/* GROUP HEADER */
+.grp-hd{
+  display:flex;align-items:center;gap:9px;
+  padding:9px 20px;background:var(--navy);
+  position:sticky;top:0;z-index:10;
+}
+.grp-num{background:var(--red);color:white;font-weight:800;font-size:10px;padding:2px 8px;border-radius:4px;letter-spacing:0.04em;flex-shrink:0;}
+.grp-vi{font-size:12.5px;font-weight:700;color:white;}
+.grp-jp{font-family:'Noto Sans JP',sans-serif;font-size:10.5px;color:rgba(255,255,255,0.48);margin-left:2px;}
+.grp-ct{margin-left:auto;font-size:10.5px;color:rgba(255,255,255,0.38);}
+
+/* ITEM ROW */
+.item-row{
+  display:grid;grid-template-columns:40px 1fr 42px;
+  border-bottom:1px solid var(--border);cursor:pointer;transition:background 0.12s;
+}
+.item-row:last-of-type{border-bottom:none;}
+.item-row:hover{background:#F7FAFF;}
+.item-row.warn-row{background:#FFFBF6;}
+.item-row.warn-row:hover{background:#FFF4E8;}
+.item-row.done{opacity:0.55;}
+.i-num{
+  display:flex;flex-direction:column;align-items:center;
+  padding-top:14px;font-size:12px;font-weight:800;color:var(--sub);
+  border-right:1px solid var(--border);
+}
+.i-num .ck{
+  margin-top:5px;width:17px;height:17px;border:2px solid var(--border);
+  border-radius:4px;transition:all 0.15s;background:white;
+  display:flex;align-items:center;justify-content:center;font-size:10px;color:transparent;
+}
+.item-row.done .i-num .ck{background:var(--green);border-color:var(--green);color:white;}
+.item-row.done .i-num{color:var(--green);}
+.i-body{padding:11px 14px 12px 16px;border-right:1px solid var(--border);}
+.i-vi{font-size:13.5px;font-weight:700;color:var(--navy);margin-bottom:1px;}
+.i-vi .sub-item{font-size:12.5px;font-weight:600;color:#2a3a5a;margin-top:4px;padding-left:10px;border-left:3px solid var(--border);}
+.i-jp{font-family:'Noto Sans JP',sans-serif;font-size:11px;color:var(--sub);margin-bottom:6px;font-weight:400;}
+.i-note{font-size:12px;color:#3a3a3a;line-height:1.6;}
+.callout{
+  display:block;margin-top:5px;padding:5px 10px;
+  border-radius:0 5px 5px 0;font-size:11.5px;line-height:1.5;
+}
+.callout.warn{background:#FFF0F0;border-left:3px solid var(--red);color:#6e0010;}
+.callout.tip{background:#FFF8E1;border-left:3px solid var(--gold);color:#4a3000;}
+.callout.ok{background:#EEF8F2;border-left:3px solid var(--green);color:#0e3c1e;}
+.callout.info{background:#EEF4FF;border-left:3px solid #3a70c8;color:#0d2a6a;}
+.i-bdg{display:flex;align-items:flex-start;justify-content:center;padding:13px 9px 0;}
+
+/* TAX TABLE */
+.tax-box{margin-top:8px;border:1px solid var(--border);border-radius:7px;overflow:hidden;}
+.tax-box-hd{background:var(--navy);color:white;font-size:11.5px;font-weight:700;padding:6px 13px;font-family:'Noto Sans JP',sans-serif;}
+.tax-tbl{width:100%;border-collapse:collapse;font-size:11.5px;}
+.tax-tbl th{background:#F0F4FA;padding:5px 11px;text-align:left;font-size:11px;font-weight:700;color:var(--sub);border-bottom:1px solid var(--border);}
+.tax-tbl td{padding:5px 11px;border-bottom:1px solid #EEF2F8;vertical-align:top;}
+.tax-tbl tr:last-child td{border-bottom:none;}
+.tax-tbl .doc{font-weight:600;color:var(--navy);}
+.tax-tbl .doc-jp{font-family:'Noto Sans JP',sans-serif;font-size:10.5px;color:var(--sub);display:block;}
+.tax-tbl .yr{font-family:'Noto Sans JP',sans-serif;font-weight:800;color:var(--red);font-size:12.5px;}
+.tax-tbl .yr-note{font-size:10.5px;color:var(--sub);display:block;}
+.tax-tbl .where{font-size:11px;color:#444;}
+
+/* CERT TABLE */
+.cert-tbl{width:100%;border-collapse:collapse;font-size:11.5px;margin-top:7px;border:1px solid var(--border);border-radius:6px;overflow:hidden;}
+.cert-tbl th{background:#2D4A6E;color:white;padding:5px 11px;font-size:10.5px;font-weight:700;text-align:left;}
+.cert-tbl td{padding:5px 11px;border-bottom:1px solid var(--border);}
+.cert-tbl tr:last-child td{border-bottom:none;}
+.cert-tbl tr:nth-child(even) td{background:var(--light);}
+.ok-c{color:var(--green);font-weight:800;}
+.no-c{color:var(--red);font-weight:700;}
+
+/* ALERT */
+.alert-box{padding:14px 22px;background:#FFFBF0;border-top:2px solid var(--gold);}
+.alert-box h3{font-size:12.5px;font-weight:800;color:var(--navy);margin-bottom:9px;display:flex;align-items:center;gap:5px;}
+.alert-list{list-style:none;display:flex;flex-direction:column;gap:5px;}
+.alert-list li{font-size:12px;padding-left:17px;position:relative;color:#3a2800;line-height:1.5;}
+.alert-list li::before{content:'⚠';position:absolute;left:0;font-size:10.5px;top:2px;}
+.alert-list li strong{color:var(--red);}
+
+/* SIGN */
+.sign-block{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--border);}
+.sign-cell{padding:14px 20px;}
+.sign-cell:first-child{border-right:1px solid var(--border);}
+.sign-cell .s-title{font-size:11.5px;font-weight:700;color:var(--navy);margin-bottom:10px;}
+.sign-line{border-bottom:1px solid var(--border);margin:13px 0 7px;}
+.sign-date{font-size:11.5px;color:var(--sub);}
+
+/* FOOTER */
+.footer-bar{background:var(--navy);padding:10px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:5px;border-radius:0 0 14px 14px;}
+.footer-bar .fl{font-size:10.5px;color:rgba(255,255,255,0.42);}
+.footer-bar .fr{font-family:'Noto Sans JP',sans-serif;font-size:10.5px;color:rgba(255,255,255,0.48);}
+
+/* PRINT BTN */
+.print-btn{
+  position:fixed;bottom:24px;right:24px;
+  background:var(--red);color:white;border:none;border-radius:50px;
+  padding:10px 20px;font-size:13px;font-weight:700;cursor:pointer;
+  box-shadow:0 4px 18px rgba(200,16,46,0.36);
+  display:flex;align-items:center;gap:6px;
+  transition:transform 0.15s,box-shadow 0.15s;
+  font-family:'Be Vietnam Pro',sans-serif;z-index:100;
+}
+.print-btn:hover{transform:translateY(-2px);box-shadow:0 6px 24px rgba(200,16,46,0.46);}
+</style>
+</head>
+<body>
+<div class="page-wrap">
+
+<!-- HEADER -->
+<header>
+  <div class="logo-box">
+    <img src="https://i.imgur.com/xjeuEHT.jpeg" alt="JAPAN LINK">
+  </div>
+  <div class="hd">
+    <div class="sup">株式会社 JAPAN LINK　｜　Hồ sơ visa</div>
+    <h1>特定技能２号（外食業）— Toàn bộ giấy tờ</h1>
+    <h2>在留資格変更許可申請用　｜　第１表 ＋ 第２表の２ ＋ 第３表の１１</h2>
+    <div class="pills">
+      <span class="pill">Cập nhật: 12/05/2026</span>
+      <span class="pill">令和８年４月１日改定</span>
+      <span class="pill red">Người Việt Nam</span>
+      <span class="pill gold">外食業（Nhà hàng）</span>
+      <span class="pill">変更申請</span>
+    </div>
+  </div>
+</header>
+
+<!-- TAB NAV -->
+<div class="tab-nav">
+  <button class="tab-btn active" onclick="switchTab('t1',this)">
+    第１表　Giấy tờ Người Lao Động
+    <span class="tb-jp">申請人関係書類</span>
+    <span class="tb-ct" id="ct1"></span>
+  </button>
+  <button class="tab-btn" onclick="switchTab('t2',this)">
+    第２表の２　Giấy tờ Công Ty
+    <span class="tb-jp">所属機関（法人）関係書類</span>
+    <span class="tb-ct" id="ct2"></span>
+  </button>
+  <button class="tab-btn" onclick="switchTab('t3',this)">
+    第３表の１１　Ngành Nhà Hàng
+    <span class="tb-jp">外食業分野書類</span>
+    <span class="tb-ct" id="ct3"></span>
+  </button>
+</div>
+
+<!-- LEGEND -->
+<div class="legend">
+  <span class="leg-lbl">KÝ HIỆU：</span>
+  <div class="leg-item"><span class="badge req">○</span> Bắt buộc（必須）</div>
+  <div class="leg-item"><span class="badge cond">△</span> Có điều kiện（条件付き）</div>
+  <div class="prog-wrap">
+    <span class="prog-lbl" id="plbl">Đã chuẩn bị: 0 / 0</span>
+    <div class="prog-track"><div class="prog-fill" id="pbar"></div></div>
+  </div>
+</div>
+
+<!-- CARD -->
+<div class="card">
+
+<!-- ═══════════════════════════════════════
+     TAB 1: 第１表 — NGƯỜI LAO ĐỘNG
+═══════════════════════════════════════ -->
+<div class="tab-panel active" id="t1">
+
+  <!-- GRP A: Đơn từ chung -->
+  <div class="grp-hd">
+    <span class="grp-num">A</span>
+    <span class="grp-vi">Đơn từ & danh sách hồ sơ</span>
+    <span class="grp-jp">申請書・書類一覧</span>
+    <span class="grp-ct">番号 1–3</span>
+  </div>
+
+  <!-- 1 -->
+  <div class="item-row" onclick="tog(this)">
+    <div class="i-num">1<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Danh sách người nộp đơn (申請人名簿)</div>
+      <div class="i-jp">－</div>
+      <div class="i-note">
+        <span class="callout ok">Chỉ cần khi nộp đồng thời nhiều người cho cùng một công ty. Nộp 1 người → không cần.</span>
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge cond">△</span></div>
+  </div>
+
+  <!-- 2 -->
+  <div class="item-row" onclick="tog(this)">
+    <div class="i-num">2<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Bảng danh sách hồ sơ (file checklist này)</div>
+      <div class="i-jp">「特定技能２号」に係る提出書類一覧表　－</div>
+      <div class="i-note">
+        Nộp kèm đủ 3 phần: <strong>①第１表（含む表紙）　②第２表の２　③第３表の１１</strong>
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge req">○</span></div>
+  </div>
+
+  <!-- 3 -->
+  <div class="item-row warn-row" onclick="tog(this)">
+    <div class="i-num">3<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Đơn xin chuyển đổi tư cách lưu trú</div>
+      <div class="i-jp">在留資格変更許可申請書（別記第30号様式）</div>
+      <div class="i-note">
+        Tải mẫu chính thức từ trang 入管庁. Ký tên người lao động, dán ảnh thẻ vào đơn.
+        <span class="callout warn">Ảnh phải <strong>縦4cm × 横3cm</strong>, chụp trong 6 tháng gần nhất (sau 12/11/2025), nền trắng, không mũ. Ghi tên ở mặt sau ảnh.</span>
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge req">○</span></div>
+  </div>
+
+  <!-- GRP B: Hợp đồng lao động -->
+  <div class="grp-hd">
+    <span class="grp-num">B</span>
+    <span class="grp-vi">Hợp đồng & điều kiện lao động</span>
+    <span class="grp-jp">雇用契約・条件書類</span>
+    <span class="grp-ct">番号 4–7</span>
+  </div>
+
+  <!-- 4 -->
+  <div class="item-row" onclick="tog(this)">
+    <div class="i-num">4<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">（1）Giải trình về lương / （2）Bản sao quy chế lương</div>
+      <div class="i-jp">（1）特定技能外国人の報酬に関する説明書（参考様式 第1-4号）／（2）賃金規程の写し</div>
+      <div class="i-note">
+        <span class="callout ok">Bỏ được nếu công ty đã nhận người 特定技能 trong cùng năm tài chính (同一年度内) hoặc có thực tích phù hợp. Lần đầu nhận → phải nộp.</span>
+        Lưu ý: 入管 kiểm tra kỹ lương người nước ngoài không thấp hơn người Nhật cùng vị trí.
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge cond">△</span></div>
+  </div>
+
+  <!-- 5 -->
+  <div class="item-row warn-row" onclick="tog(this)">
+    <div class="i-num">5<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Hợp đồng lao động đặc định (bản sao)</div>
+      <div class="i-jp">特定技能雇用契約書の写し（参考様式 第1-5号）</div>
+      <div class="i-note">
+        <span class="callout warn">Bắt buộc có <strong>bản tiếng Việt</strong> kèm theo + <strong>chữ ký của người lao động</strong>. Chỉ có bản tiếng Nhật → bị yêu cầu bổ sung.</span>
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge req">○</span></div>
+  </div>
+
+  <!-- 6 -->
+  <div class="item-row warn-row" onclick="tog(this)">
+    <div class="i-num">6<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Điều kiện làm việc + Bảng lương + Lịch (nếu có)</div>
+      <div class="i-jp">（1）雇用条件書の写し（参考様式 第1-6号）／（2）賃金の支払の写し（第1-6号別紙）／（3）年間カレンダー △／（4）変形労働時間制協定書 △</div>
+      <div class="i-note">
+        <strong>（1）và（2）bắt buộc</strong>: phải có bản tiếng Việt + chữ ký người lao động.<br>
+        <strong>（3）và（4）</strong>: chỉ cần nếu công ty áp dụng <strong>１年単位の変形労働時間制</strong>.
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge req">○</span></div>
+  </div>
+
+  <!-- 7 -->
+  <div class="item-row" onclick="tog(this)">
+    <div class="i-num">7<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">（1）Giải trình quá trình tuyển dụng / （2）Xác nhận công ty giới thiệu</div>
+      <div class="i-jp">（1）雇用の経緯に係る説明書（参考様式 第1-16号）／（2）人材サービス総合サイト画面印刷</div>
+      <div class="i-note">
+        <span class="callout ok">Bỏ được nếu công ty đã có kinh nghiệm nhận người 特定技能 trong cùng năm tài chính.</span>
+        （2）chỉ cần khi tuyển qua <strong>職業紹介事業者</strong> — in trang xác nhận từ trang 人材サービス総合サイト của Bộ Lao động.
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge cond">△</span></div>
+  </div>
+
+  <!-- GRP C: Sức khoẻ -->
+  <div class="grp-hd">
+    <span class="grp-num">C</span>
+    <span class="grp-vi">Sức khỏe</span>
+    <span class="grp-jp">健康診断</span>
+    <span class="grp-ct">番号 8</span>
+  </div>
+
+  <!-- 8 -->
+  <div class="item-row warn-row" onclick="tog(this)">
+    <div class="i-num">8<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">（1）Phiếu khám sức khỏe cá nhân / （2）Phiếu tự khai</div>
+      <div class="i-jp">（1）健康診断個人票（参考様式 第1-3号）／（2）受診者の申告書（参考様式 第1-3号別紙）</div>
+      <div class="i-note">
+        <strong>Cả 2 đều bắt buộc</strong>. （1）phải đủ tất cả hạng mục theo mẫu; nếu viết tiếng nước ngoài → dịch sang tiếng Nhật.
+        <span class="callout warn">（2）phải điền <strong>SAU khi đã khám xong</strong>. Đây là giấy hay bị bỏ sót nhất trong nhóm sức khỏe.</span>
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge req">○</span></div>
+  </div>
+
+  <!-- GRP D: Thuế -->
+  <div class="grp-hd">
+    <span class="grp-num">D</span>
+    <span class="grp-vi">Thuế cá nhân</span>
+    <span class="grp-jp">税関係書類　番号 9–11</span>
+    <span class="grp-ct">3 loại, phải cùng năm</span>
+  </div>
+
+  <!-- 9 -->
+  <div class="item-row warn-row" onclick="tog(this)">
+    <div class="i-num">9<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Chứng nhận đã nộp thuế cư trú cá nhân</div>
+      <div class="i-jp">個人住民税の納税証明書（市区町村発行）</div>
+      <div class="i-note">
+        <div class="tax-box">
+          <div class="tax-box-hd">Xác định năm cần lấy — Nộp hồ sơ: 12/05/2026（令和８年５月）</div>
+          <table class="tax-tbl">
+            <tr><th>Tình huống</th><th>Năm cần lấy</th><th>Lấy ở đâu</th></tr>
+            <tr>
+              <td>Thuế R7年度 <strong>đã nộp xong</strong> ✓<br><span style="font-size:10.5px;color:var(--sub)">（trường hợp này）</span></td>
+              <td><span class="yr">R7年度</span></td>
+              <td class="where">市区町村（UBND phường）</td>
+            </tr>
+            <tr>
+              <td>Thuế R7年度 <strong>chưa nộp đủ</strong><br><span style="font-size:10.5px;color:var(--sub)">（tham khảo）</span></td>
+              <td><span class="yr" style="color:var(--orange)">R6年度</span></td>
+              <td class="where">市区町村</td>
+            </tr>
+          </table>
+        </div>
+        <span class="callout tip">Nếu được hoãn nộp thuế (納税緩和措置) → nộp kèm thông báo cho phép hoãn.</span>
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge cond">△</span></div>
+  </div>
+
+  <!-- 10 -->
+  <div class="item-row warn-row" onclick="tog(this)">
+    <div class="i-num">10<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Chứng nhận thu nhập (課税証明書)</div>
+      <div class="i-jp">個人住民税の課税証明書（市区町村発行）</div>
+      <div class="i-note">
+        <div class="tax-box">
+          <table class="tax-tbl">
+            <tr><th>Tình huống</th><th>Năm cần lấy</th><th>Nội dung xác nhận</th></tr>
+            <tr>
+              <td>Thuế R7 đã nộp xong ✓</td>
+              <td><span class="yr">R7年度</span></td>
+              <td class="where">Xác nhận lương <strong>R6年分（2024）</strong></td>
+            </tr>
+            <tr>
+              <td>Thuế R7 chưa nộp đủ</td>
+              <td><span class="yr" style="color:var(--orange)">R6年度</span></td>
+              <td class="where">Xác nhận lương R5年分</td>
+            </tr>
+          </table>
+        </div>
+        <span class="callout warn">Năm của 課税証明書 phải <strong>khớp hoàn toàn</strong> với 納税証明書 (số 9) và 源泉徴収票 (số 11). Lệch năm → 入管 hỏi lại ngay.</span>
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge cond">△</span></div>
+  </div>
+
+  <!-- 11 -->
+  <div class="item-row warn-row" onclick="tog(this)">
+    <div class="i-num">11<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Phiếu khấu trừ thuế tại nguồn (bản sao)</div>
+      <div class="i-jp">給与所得の源泉徴収票の写し</div>
+      <div class="i-note">
+        <div class="tax-box">
+          <table class="tax-tbl">
+            <tr><th>Tình huống</th><th>Năm cần lấy</th><th>Lấy ở đâu</th></tr>
+            <tr>
+              <td>Thuế R7 đã nộp xong ✓</td>
+              <td><span class="yr">R6年分</span></td>
+              <td class="where">Công ty (cũ hoặc hiện tại) cấp</td>
+            </tr>
+            <tr>
+              <td>Thuế R7 chưa nộp đủ</td>
+              <td><span class="yr" style="color:var(--orange)">R5年分</span></td>
+              <td class="where">Công ty cấp</td>
+            </tr>
+          </table>
+        </div>
+        <span class="callout tip">Nếu làm nhiều nơi trong năm và nơi cuối không làm <strong>年末調整</strong> → phải <strong>確定申告</strong> trước, rồi nộp thêm <strong>納税証明書（その３）</strong> từ 税務署.</span>
+        <span class="callout info">Có thể bỏ qua cả 3 giấy (số 9–11) nếu đã nộp trong vòng 1 năm gần nhất và nội dung không thay đổi.</span>
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge cond">△</span></div>
+  </div>
+
+  <!-- GRP E: Bảo hiểm -->
+  <div class="grp-hd">
+    <span class="grp-num">E</span>
+    <span class="grp-vi">Bảo hiểm y tế & hưu trí quốc dân</span>
+    <span class="grp-jp">国民健康保険・国民年金　番号 12–15</span>
+    <span class="grp-ct">Chỉ nếu không tham gia 社会保険</span>
+  </div>
+
+  <!-- 12 -->
+  <div class="item-row" onclick="tog(this)">
+    <div class="i-num">12<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Chứng nhận tham gia bảo hiểm y tế quốc dân</div>
+      <div class="i-jp">医療保険の資格情報の写し（MynaPortal）または資格確認書の写し　－</div>
+      <div class="i-note">
+        Chỉ cần nếu đang tham gia <strong>国民健康保険</strong>.
+        <span class="callout warn">Bắt buộc <strong>che（マスキング）</strong> số 保険者番号 và số 被保険者等記号・番号 bằng bút đen trước khi nộp.</span>
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge cond">△</span></div>
+  </div>
+
+  <!-- 13 -->
+  <div class="item-row" onclick="tog(this)">
+    <div class="i-num">13<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Chứng nhận đã nộp bảo hiểm y tế quốc dân (1 năm gần nhất)</div>
+      <div class="i-jp">国民健康保険料（税）納付証明書（市区町村発行）</div>
+      <div class="i-note">
+        Chỉ cần nếu đang tham gia 国民健康保険. Che số bảo hiểm trước khi nộp.
+        <span class="callout tip">Nếu được hoãn nộp → nộp kèm thông báo cho phép hoãn. Có tháng gián đoạn → chuẩn bị giải trình.</span>
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge cond">△</span></div>
+  </div>
+
+  <!-- 14 -->
+  <div class="item-row" onclick="tog(this)">
+    <div class="i-num">14<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Phiếu tra cứu hồ sơ bảo hiểm hưu trí quốc dân</div>
+      <div class="i-jp">被保険者記録照会回答票（日本年金機構または年金事務所）</div>
+      <div class="i-note">
+        Chỉ cần nếu đang tham gia <strong>国民年金</strong>. Che số <strong>基礎年金番号</strong>.
+        <span class="callout ok">Có thể bỏ nếu nộp biên lai 24 tháng ở số 15.</span>
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge cond">△</span></div>
+  </div>
+
+  <!-- 15 -->
+  <div class="item-row" onclick="tog(this)">
+    <div class="i-num">15<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Hồ sơ đóng hưu trí quốc dân 24 tháng</div>
+      <div class="i-jp">被保険者記録照会（納付Ⅱ）または国民年金保険料領収証書の写し（24か月分）　日本年金機構または年金事務所</div>
+      <div class="i-note">
+        Chỉ cần nếu đang tham gia 国民年金. Che số 基礎年金番号.
+        <span class="callout info">Nộp tháng 5/2026 → cần <strong>tháng 3/2024 ～ tháng 2/2026</strong> (24 tháng).</span>
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge cond">△</span></div>
+  </div>
+
+  <!-- GRP F: Nghĩa vụ & cam kết -->
+  <div class="grp-hd">
+    <span class="grp-num">F</span>
+    <span class="grp-vi">Nghĩa vụ công cộng còn nợ & cam kết</span>
+    <span class="grp-jp">公的義務関係　番号 16–17</span>
+    <span class="grp-ct"></span>
+  </div>
+
+  <!-- 16 -->
+  <div class="item-row" onclick="tog(this)">
+    <div class="i-num">16<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Bằng chứng đã thực hiện nghĩa vụ từ lần xin visa trước</div>
+      <div class="i-jp">前回申請時に履行すべきであった公的義務に係る書類　－</div>
+      <div class="i-note">
+        Chỉ cần nếu lần xin visa trước đã ký <strong>誓約書（số 17）</strong> cam kết sẽ đóng thuế/bảo hiểm → lần này nộp bằng chứng đã thực hiện.
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge cond">△</span></div>
+  </div>
+
+  <!-- 17 -->
+  <div class="item-row" onclick="tog(this)">
+    <div class="i-num">17<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Cam kết thực hiện nghĩa vụ công cộng</div>
+      <div class="i-jp">公的義務履行に関する誓約書（参考様式 第1-26号）</div>
+      <div class="i-note">
+        <span class="callout warn">Cần nếu đang <strong>nợ bất kỳ khoản nào</strong> trong số 9, 11, 13, 15 (thuế hoặc bảo hiểm).</span>
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge cond">△</span></div>
+  </div>
+
+  <!-- GRP G: Thực tập & MOC -->
+  <div class="grp-hd">
+    <span class="grp-num">G</span>
+    <span class="grp-vi">Lịch sử thực tập kỹ năng & MOC người Việt</span>
+    <span class="grp-jp">技能実習・二国間取決　番号 18–19</span>
+    <span class="grp-ct"></span>
+  </div>
+
+  <!-- 18 -->
+  <div class="item-row" onclick="tog(this)">
+    <div class="i-num">18<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Báo cáo chuyển giao kỹ năng</div>
+      <div class="i-jp">技能移転に係る申告書（参考様式 第1-10号）</div>
+      <div class="i-note">
+        Chỉ cần nếu trước đây đã hoạt động trong diện <strong>技能実習</strong>. Cần bản tiếng Việt + chữ ký người lao động.
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge cond">△</span></div>
+  </div>
+
+  <!-- 19 -->
+  <div class="item-row warn-row" onclick="tog(this)">
+    <div class="i-num">19<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Giấy tờ theo hiệp định MOC Việt–Nhật</div>
+      <div class="i-jp">二国間取決において定められた遵守すべき手続に係る書類　－</div>
+      <div class="i-note">
+        <span class="callout warn">Áp dụng cho <strong>người Việt Nam và Campuchia</strong>（令和８年４月現在）. Đây là mục <strong>hay bị bỏ sót nhất</strong> trong toàn bộ hồ sơ. 入管 kiểm tra riêng biệt.</span>
+        Chi tiết: <a href="https://www.moj.go.jp/isa/applications/ssw/nyuukokukanri05_00021.html" target="_blank" style="color:var(--red);font-size:11.5px">→ Trang chính thức 入管庁</a>
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge cond">△</span></div>
+  </div>
+
+</div><!-- /tab-panel t1 -->
+
+
+<!-- ═══════════════════════════════════════
+     TAB 2: 第２表の２ — CÔNG TY (PHÁP NHÂN)
+═══════════════════════════════════════ -->
+<div class="tab-panel" id="t2">
+
+  <div class="note-banner">
+    Nếu <strong>cùng năm tài chính đã nộp hồ sơ 特定技能 cho người khác trước đó</strong> → toàn bộ bảng này có thể bỏ qua（提出不要）.
+  </div>
+
+  <div class="grp-hd">
+    <span class="grp-num">所属機関</span>
+    <span class="grp-vi">Giấy tờ Công Ty — Pháp nhân</span>
+    <span class="grp-jp">特定技能２号・法人　第２表の２</span>
+    <span class="grp-ct">8 mục</span>
+  </div>
+
+  <!-- C1 -->
+  <div class="item-row" onclick="tog(this)">
+    <div class="i-num">1<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Bản giới thiệu tổng quan công ty</div>
+      <div class="i-jp">特定技能所属機関概要書（参考様式 第1-11-1号）</div>
+      <div class="i-note">Tự điền theo mẫu. Ghi đúng ngành nghề, quy mô nhân sự, địa chỉ kinh doanh.</div>
+    </div>
+    <div class="i-bdg"><span class="badge req">○</span></div>
+  </div>
+
+  <!-- C2 -->
+  <div class="item-row warn-row" onclick="tog(this)">
+    <div class="i-num">2<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Giấy chứng nhận đăng ký doanh nghiệp</div>
+      <div class="i-jp">登記事項証明書（法務局発行）</div>
+      <div class="i-note">
+        <span class="callout warn">Phải còn trong hạn — thông thường 入管 chấp nhận bản cấp trong vòng <strong>3 tháng</strong>.</span>
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge req">○</span></div>
+  </div>
+
+  <!-- C3 -->
+  <div class="item-row warn-row" onclick="tog(this)">
+    <div class="i-num">3<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Bản sao 住民票 của tất cả 役員 tham gia điều hành</div>
+      <div class="i-jp">業務執行に関与する役員の住民票の写し（市区町村発行）</div>
+      <div class="i-note">
+        <span class="callout warn">Yêu cầu đặc biệt: bản <strong>KHÔNG ghi số My Number</strong>, nhưng <strong>CÓ ghi 本籍地（quê quán）</strong>. Hay bị lấy sai bản.</span>
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge req">○</span></div>
+  </div>
+
+  <!-- C4 -->
+  <div class="item-row" onclick="tog(this)">
+    <div class="i-num">4<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Cam kết của 役員 không tham gia điều hành</div>
+      <div class="i-jp">特定技能所属機関の役員に関する誓約書（参考様式 第1-23号）</div>
+      <div class="i-note">
+        <span class="callout ok">Chỉ cần nếu có 役員 không liên quan trực tiếp đến việc tiếp nhận 特定技能.</span>
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge cond">△</span></div>
+  </div>
+
+  <!-- C5 -->
+  <div class="item-row" onclick="tog(this)">
+    <div class="i-num">5<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Chứng nhận đã nộp bảo hiểm lao động (không nợ)</div>
+      <div class="i-jp">労働保険料等納付証明書（未納なし証明）（労働局発行）</div>
+      <div class="i-note">
+        Nếu đang được hoãn nộp → kèm thêm <strong>納付の猶予許可通知書</strong> hoặc <strong>換価の猶予許可通知書の写し</strong>.
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge req">○</span></div>
+  </div>
+
+  <!-- C6 -->
+  <div class="item-row warn-row" onclick="tog(this)">
+    <div class="i-num">6<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Xác nhận đóng bảo hiểm xã hội (社会保険) 24 tháng</div>
+      <div class="i-jp">社会保険料納入状況回答票　または　健康保険・厚生年金保険料領収証書の写し（24か月分）　日本年金機構または年金事務所</div>
+      <div class="i-note">
+        <span class="callout info">Nộp T5/2026 → cần <strong>tháng 3/2024 ～ tháng 2/2026</strong> (24 tháng).</span>
+        Nếu được hoãn nộp nhưng không ghi trên phiếu → nộp kèm thông báo cho phép hoãn.
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge req">○</span></div>
+  </div>
+
+  <!-- C7 -->
+  <div class="item-row warn-row" onclick="tog(this)">
+    <div class="i-num">7<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Chứng nhận không nợ thuế — Mẫu その３ (3 loại thuế)</div>
+      <div class="i-jp">納税証明書（その３）（税務署発行）</div>
+      <div class="i-note">
+        Phải xác nhận cả <strong>3 loại thuế</strong>:<br>
+        ① 源泉所得税及び復興特別所得税　② 法人税　③ 消費税及び地方消費税
+        <span class="callout tip">Lấy ở <strong>税務署</strong> (không phải 市区町村). Nếu đang được hoãn → nộp kèm thông báo + 納税証明書（その１）cho các loại còn nợ.</span>
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge req">○</span></div>
+  </div>
+
+  <!-- C8 -->
+  <div class="item-row warn-row" onclick="tog(this)">
+    <div class="i-num">8<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Chứng nhận đã nộp thuế cư trú pháp nhân — 2 năm gần nhất</div>
+      <div class="i-jp">直近２年度分の法人住民税の納税証明書（市区町村発行）</div>
+      <div class="i-note">
+        <span class="callout warn">Phải lấy <strong>２年度分</strong> — không phải 1 năm. Đây là lỗi hay gặp nhất ở bảng công ty.</span>
+        Nếu được hoãn và không ghi trên chứng nhận → nộp kèm thông báo cho phép hoãn.
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge req">○</span></div>
+  </div>
+
+</div><!-- /tab-panel t2 -->
+
+
+<!-- ═══════════════════════════════════════
+     TAB 3: 第３表の１１ — NGÀNH NHÀ HÀNG
+═══════════════════════════════════════ -->
+<div class="tab-panel" id="t3">
+
+  <div class="grp-hd">
+    <span class="grp-num">外食業</span>
+    <span class="grp-vi">Giấy tờ đặc thù ngành Nhà hàng</span>
+    <span class="grp-jp">外食業分野　特定技能２号　第３表の１１</span>
+    <span class="grp-ct">7 mục</span>
+  </div>
+
+  <!-- F1 -->
+  <div class="item-row warn-row" onclick="tog(this)">
+    <div class="i-num">1<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Chứng chỉ kỹ năng ngành nhà hàng — 特定技能２号 (bản sao)</div>
+      <div class="i-jp">外食業特定技能２号技能測定試験　合格証明書の写し　－</div>
+      <div class="i-note">
+        <span class="callout warn">Phải là chứng chỉ <strong>２号</strong>. Chứng chỉ 外食業１号 <strong>không được chấp nhận</strong> — hai kỳ thi hoàn toàn khác nhau.</span>
+        <span class="callout ok">Bỏ được nếu đã nộp trước đó và còn hiệu lực, nội dung không thay đổi.</span>
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge cond">△</span></div>
+  </div>
+
+  <!-- F2 -->
+  <div class="item-row warn-row" onclick="tog(this)">
+    <div class="i-num">2<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Chứng chỉ tiếng Nhật N3 trở lên (bản sao)</div>
+      <div class="i-jp">日本語能力試験（N３以上）合格証明書の写し　－</div>
+      <div class="i-note">
+        Yêu cầu tối thiểu <strong>N3</strong>. Các chứng chỉ được chấp nhận:
+        <table class="cert-tbl" onclick="event.stopPropagation()">
+          <tr><th>Chứng chỉ</th><th>Mức tối thiểu</th><th>Chấp nhận?</th></tr>
+          <tr><td>JLPT（日本語能力試験）</td><td>N3 以上</td><td class="ok-c">Có ✓</td></tr>
+          <tr><td>J-TEST（実用日本語検定）</td><td>B～D級</td><td class="ok-c">Có ✓</td></tr>
+          <tr><td>BJT ビジネス日本語能力テスト</td><td>400点以上</td><td class="ok-c">Có ✓</td></tr>
+          <tr><td>JLPT N4 / N5</td><td>—</td><td class="no-c">Không ✗</td></tr>
+          <tr><td>JFT-Basic</td><td>—</td><td class="no-c">Không ✗</td></tr>
+        </table>
+        <span class="callout ok">Bỏ được nếu đã nộp trước đó và còn hiệu lực.</span>
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge cond">△</span></div>
+  </div>
+
+  <!-- F3 -->
+  <div class="item-row" onclick="tog(this)">
+    <div class="i-num">3<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Cam kết tiếp nhận 特定技能 ngành ngoại thực (từ phía công ty)</div>
+      <div class="i-jp">外食業分野における特定技能外国人の受入れに関する誓約書（特定技能所属機関）（分野参考様式 第14-1号）</div>
+      <div class="i-note">Bắt buộc mọi trường hợp. Công ty ký, không cần chữ ký người lao động.</div>
+    </div>
+    <div class="i-bdg"><span class="badge req">○</span></div>
+  </div>
+
+  <!-- F4 -->
+  <div class="item-row warn-row" onclick="tog(this)">
+    <div class="i-num">4<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Giấy phép kinh doanh nhà hàng (bản sao)</div>
+      <div class="i-jp">飲食店営業の営業許可証または届出書の写し　－</div>
+      <div class="i-note">
+        <span class="callout ok">Bỏ được nếu đã nộp trong lần trước (còn hiệu lực, nội dung không thay đổi).</span>
+        <span class="callout warn">Nếu <strong>tên trên giấy phép khác tên công ty tuyển dụng</strong> → phải nộp thêm:<br>
+        ① <strong>理由書</strong> — giải trình lý do tên khác<br>
+        ② <strong>Hợp đồng</strong> giữa công ty và chủ/quản lý mặt bằng về kinh doanh dịch vụ ăn uống tại địa điểm đó</span>
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge cond">△</span></div>
+  </div>
+
+  <!-- F5 -->
+  <div class="item-row" onclick="tog(this)">
+    <div class="i-num">5<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Giấy phép kinh doanh theo 旅館業法 (bản sao)</div>
+      <div class="i-jp">旅館業法の旅館・ホテル営業の営業許可証の写し　－</div>
+      <div class="i-note">
+        <span class="callout ok">Chỉ cần nếu nhân viên làm việc tại <strong>旅館・ホテル</strong>. Bỏ được nếu đã nộp trong 3 năm gần nhất và còn hiệu lực.</span>
+        Nếu tên giấy phép khác tên công ty → tương tự số 4, cần 理由書 + hợp đồng.
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge cond">△</span></div>
+  </div>
+
+  <!-- F6 -->
+  <div class="item-row" onclick="tog(this)">
+    <div class="i-num">6<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Giấy phép kinh doanh theo 風営法 (bản sao)</div>
+      <div class="i-jp">風営法の風俗営業の営業許可証の写し　－</div>
+      <div class="i-note">
+        <span class="callout ok">Chỉ cần nếu nhân viên làm tại <strong>旅館・ホテル</strong> có hoạt động 風俗営業. Bỏ được nếu đã nộp trong 3 năm gần nhất.</span>
+        Nếu tên giấy phép khác tên công ty → cần 理由書 + hợp đồng (giống số 4).
+      </div>
+    </div>
+    <div class="i-bdg"><span class="badge cond">△</span></div>
+  </div>
+
+  <!-- F7 -->
+  <div class="item-row" onclick="tog(this)">
+    <div class="i-num">7<div class="ck">✓</div></div>
+    <div class="i-body">
+      <div class="i-vi">Giấy chứng nhận thành viên Hiệp hội (từ phía công ty)</div>
+      <div class="i-jp">協議会の構成員であることの証明書（特定技能所属機関）（協議会発行）</div>
+      <div class="i-note">Bắt buộc mọi trường hợp. Do <strong>外食業協議会</strong> cấp cho công ty.</div>
+    </div>
+    <div class="i-bdg"><span class="badge req">○</span></div>
+  </div>
+
+</div><!-- /tab-panel t3 -->
+
+<!-- ALERT -->
+<div class="alert-box">
+  <h3>⚠ Điểm hay bị trả hồ sơ — Kiểm tra cuối trước khi nộp</h3>
+  <ul class="alert-list">
+    <li>Ảnh thẻ sai cỡ hoặc quá 6 tháng (<strong>縦4cm×横3cm</strong>, chụp sau 12/11/2025)</li>
+    <li>Thiếu <strong>受診者の申告書</strong> đi kèm phiếu khám sức khỏe (số 8 — 第１表)</li>
+    <li>Bộ 3 thuế lệch năm — <strong>納税・課税証明書 R7年度 ＋ 源泉徴収票 R6年分</strong> phải khớp nhau</li>
+    <li>住民票 của 役員 lấy sai bản — phải <strong>không có My Number, có 本籍地</strong> (số 3 — 第２表)</li>
+    <li>法人住民税 chỉ lấy 1 năm — phải lấy <strong>２年度分</strong> (số 8 — 第２表)</li>
+    <li>Chứng chỉ kỹ năng dùng nhầm <strong>外食業１号</strong> thay vì ２号 (số 1 — 第３表)</li>
+    <li>Tiếng Nhật N4 / JFT-Basic — <strong>không đủ điều kiện</strong> cho 特定技能２号 (số 2 — 第３表)</li>
+    <li>Bỏ sót <strong>giấy tờ MOC người Việt</strong> (số 19 — 第１表) — hay bị bỏ sót nhất</li>
+  </ul>
+</div>
+
+<!-- SIGN BLOCK -->
+<div class="sign-block">
+  <div class="sign-cell">
+    <div class="s-title">Người lao động xác nhận đã chuẩn bị đầy đủ　申請人確認署名</div>
+    <div class="sign-line"></div>
+    <div class="sign-date">Ký tên / 署名：＿＿＿＿＿＿＿＿＿　　日付：令和　　年　　月　　日</div>
+  </div>
+  <div class="sign-cell">
+    <div class="s-title">Người phụ trách kiểm tra hồ sơ　担当者確認署名</div>
+    <div class="sign-line"></div>
+    <div class="sign-date">Ký tên / 署名：＿＿＿＿＿＿＿＿＿　　日付：令和　　年　　月　　日</div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer-bar">
+  <div class="fl">株式会社JAPAN LINK　｜　Tài liệu nội bộ — không phải tư vấn pháp lý chính thức</div>
+  <div class="fr">令和８年４月１日改定版　｜　外食業 特定技能２号 変更申請</div>
+</div>
+
+</div><!-- /.card -->
+</div><!-- /.page-wrap -->
+
+<button class="print-btn no-print" onclick="window.print()">🖨 In / Lưu PDF</button>
+
+<script>
+// --- Tab switching ---
+function switchTab(id, btn) {
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+  updateProgress();
+}
+
+// --- Checkbox toggle ---
+function tog(row) {
+  row.classList.toggle('done');
+  updateProgress();
+}
+
+// --- Progress ---
+const TOTALS = { t1: 19, t2: 8, t3: 7 };
+
+function updateProgress() {
+  const activePanel = document.querySelector('.tab-panel.active');
+  const id = activePanel.id;
+  const rows = activePanel.querySelectorAll('.item-row');
+  const done = activePanel.querySelectorAll('.item-row.done').length;
+  const total = rows.length;
+  const pct = total ? Math.round(done / total * 100) : 0;
+  document.getElementById('pbar').style.width = pct + '%';
+  document.getElementById('plbl').textContent = `Đã chuẩn bị: ${done} / ${total}`;
+}
+
+// Update tab counts
+function updateCounts() {
+  ['t1','t2','t3'].forEach((id, i) => {
+    const ct = document.getElementById(id).querySelectorAll('.item-row').length;
+    document.getElementById('ct' + (i+1)).textContent = ct + ' mục';
+  });
+}
+
+updateCounts();
+updateProgress();
+</script>
+</body>
+</html>
